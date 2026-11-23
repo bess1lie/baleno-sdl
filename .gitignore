@@ -1,0 +1,11 @@
+.gradle/
+build/
+.venv/
+__pycache__/
+*.pyc
+*.apk
+*.log
+*.csv
+docs/screenshots/originals/
+local.properties
+.DS_Store

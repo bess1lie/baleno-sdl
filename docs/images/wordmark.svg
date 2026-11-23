@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="180" viewBox="0 0 720 180" role="img" aria-labelledby="title desc">
+  <title id="title">BALENO SDL</title>
+  <desc id="desc">Словный знак BALENO SDL и символ из четырёх сегментов SDL-кадра</desc>
+  <rect width="720" height="180" fill="#F3F1EC"/>
+  <text x="40" y="104" fill="#292B2D" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="2">BALENO SDL</text>
+  <g transform="translate(40 128)">
+    <rect x="0" y="0" width="58" height="10" rx="2" fill="#B9B6AE"/>
+    <rect x="66" y="0" width="34" height="10" rx="2" fill="#B9B6AE"/>
+    <rect x="108" y="0" width="116" height="10" rx="2" fill="#292B2D"/>
+    <rect x="232" y="0" width="34" height="10" rx="2" fill="#A65F49"/>
+  </g>
+  <rect x="40" y="40" width="72" height="4" fill="#A65F49"/>
+</svg>
