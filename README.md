@@ -2,26 +2,31 @@
 
 ![BALENO SDL](docs/images/wordmark.svg)
 
-**Native Suzuki SDL diagnostics for Suzuki Baleno.**
+**Experimental Suzuki SDL frame codec and protocol research for Baleno diagnostics.**
 
-Специализированная диагностика Suzuki Baleno через штатный протокол SDL. Этот каталог —
-**публичный кандидат** на базе независимо подтверждённых материалов. Он не содержит
-upstream-кода `thatdevsherry/suzuki_sdl` и не заявляет лицензию до урегулирования прав.
+Ограниченный технический прототип по изучению протокола Suzuki SDL. Это **не полноценное
+диагностическое приложение**. Репозиторий содержит только независимо подтверждённые
+материалы и не включает upstream-код `thatdevsherry/suzuki_sdl`.
 
 ## Что здесь есть сейчас
 
 - независимая спецификация подтверждённых фактов протокола;
-- независимое Kotlin-ядро кадров: сборка, длина, checksum, разбор;
-- независимый Python CLI для проверки кадров;
+- независимый **SDL Frame Codec** на Kotlin: сборка кадра, длина, checksum, разбор;
+- независимый **Python Frame Checker** (`tools/frame_check.py`);
 - Kotlin/JUnit и Python/unittest наборы тестов;
-- техническая документация и реальные скриншоты исходного приложения;
-- Third-party notices с описанием правового блокера.
+- техническая документация и реальные скриншоты исходного прототипа с пометкой **Demo Mode**.
 
 ## Что пока НЕ реализовано
 
-Полная диагностика ЭБУ, декодирование параметров, DTC и расчёт расхода из live-данных.
-Причины: адреса и формулы декодирования в старом прототипе восходят к upstream без
-лицензии, а независимых доказательств для них пока недостаточно. См.
+- полноценная диагностика автомобиля;
+- live-параметры ЭБУ;
+- DTC;
+- FuelCalc и расчёт расхода из live-данных;
+- адаптация под дополнительные ECU.
+
+Адреса и формулы декодирования в старом прототипе восходят к upstream без лицензии,
+а независимых доказательств для них пока недостаточно. Дальнейшая адаптация под другие
+ECU требует отдельного независимого исследования. См.
 [INDEPENDENT_SPEC.md](docs/protocol/INDEPENDENT_SPEC.md).
 
 ## Для чего появился проект
@@ -88,4 +93,6 @@ GRADLE_USER_HOME=/mnt/DATA/suzuki/.gradle \
 
 ## License
 
-Лицензия не объявлена. Не считайте репозиторий MIT/Apache/open-source.
+No open-source license has been granted for this repository. All rights reserved. Public visibility does not grant permission to reuse, modify or redistribute the source code.
+
+См. также [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
