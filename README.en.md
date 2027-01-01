@@ -12,7 +12,7 @@ An experimental Suzuki SDL frame codec for studying the Baleno diagnostics proto
 - The Kotlin codec and Python frame checker. The public implementation builds and parses frames and checks length and checksum.
 - The [architecture](docs/architecture/overview.md) and the Kotlin/JUnit and Python/unittest tests.
 
-The frame checker makes it possible to study frame structure with saved examples.
+Use the frame checker offline with synthetic examples or local recordings with personal data removed. A valid length and checksum establish the frame format. Payload interpretation and compatibility with a specific ECU require separate validation.
 
 ## Original prototype demo
 
@@ -21,6 +21,8 @@ The screenshot shows the previous prototype in Demo Mode. The readings are illus
 ![Cockpit of the original prototype in Demo Mode](docs/screenshots/cockpit-landscape-demo.png)
 
 ## Local checks
+
+From the repository root, run the Python tests and check the two examples below. Both print `OK`. The first has an empty payload and the second displays three bytes.
 
 ```bash
 python3 -m unittest discover -s tools/tests -v
